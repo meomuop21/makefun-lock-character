@@ -14,7 +14,7 @@ Six numbered, checkable steps: (1) a reference sheet plus verbatim identity anch
 python3 main.py
 ```
 
-This writes the formula (994 characters — under the 1,000-character gate) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set). The program self-checks the gate limit and that every required topic is present before writing, and both runs write identical bytes.
+This writes the formula (993 characters — under the 1,000-character gate) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set). The program self-checks the gate limit and that every required topic is present before writing, and both runs write identical bytes.
 
 ---
 
